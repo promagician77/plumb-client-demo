@@ -1,0 +1,59 @@
+PLUMB    /    Architectural takeoff review
+Net interior floor area  •  Generated test drawings
+
+FIRST MINUTE
+
+1. Play plumb-review.mp4 for a 40-second walkthrough. The two-page
+   plumb-overview.pdf explains the separate Python benchmark.
+
+2. Extract this folder. Open plumb-lab.html in desktop Chrome or Edge.
+   Choose Live test if it is not already open. No account, install or
+   network connection is needed. The PDF reader is bundled locally.
+
+3. Select Office. It has a clear span of 14.5 by 11.5 ft, just like Lobby.
+   Check "Swap two labels". The checker now sees two room-location errors
+   while the total stays the same. This switch deliberately changes the
+   labels after extraction. Uncheck it to see the raw result again.
+
+4. Drag Width, Depth or Print size. Select New layout. The app writes a
+   fresh PDF and extracts the rooms from that file. Try the PDF, Detected
+   and Reference views. The separate design ledger uses clear spans.
+   Download Source PDF and Scorecard to retain the input and detailed JSON.
+
+5. Under Dimension check, choose Conflicting spans or No dimensions.
+   Confirm that the measured values are blank. A known reference is still
+   shown for comparison. Reset returns to the original test plan.
+
+INSPECT THE EVIDENCE
+
+Open Workspace and select a room. Inspect the vertices and scale evidence.
+Use the sheet selector for A-102 (image-only scan), A-103 (reduced print)
+or A-104 (contradictory scale). The seven built-in sheets replay Python
+outputs. Use Export to download the schedule, marked plan and geometry.
+
+For a separate upload, use Open file and choose plumb-challenge.pdf.
+Switch to ft². Its five reference areas total 1,067.75 ft².
+Copy 165.00  /  Lobby 143.00  /  Office 132.00  /  Studio 372.00  /
+Training 255.75. This is a different drawing from the default Live test.
+
+SCOPE AND LIMITS
+
+The online and offline viewers use page pixels and embedded PDF text for
+new files. OCR and vector extraction run in the separate Python package.
+Scans in the browser need manual calibration. The demo assumes a single
+unrotated plan, solid orthogonal walls, small openings and two centered
+overall dimensions. It can miss, merge or misidentify rooms.
+
+Use nonconfidential test files. All test plans are synthetic. New layouts
+share a drawing convention. Generalization to client drawings is untested.
+Human review is necessary before any estimate is used. Changing a local
+file can discard edits. Export a copy before opening another drawing.
+
+REPRODUCIBLE RESULTS
+
+Checks contains four original PDFs, their browser scorecards and separate
+Python checks of the very same bytes. Each pair includes a SHA-256 digest.
+Room overlap is intersection area divided by union area. On the controlled
+tests the minimum overlap is 95% and the area tolerance is 1%. A scale hold
+tests safe handling of missing evidence separately from quantity accuracy.
+See validation-plan.md for a proposed blind pilot and scoring rules.

@@ -1,0 +1,58 @@
+{
+  "file": "L-117-42x28-95-conflict.pdf",
+  "sha256": "5209636836c408cd57f09ead1173f76615a0ed2e4dec3cb4f371a99f48a2cd4f",
+  "route": "vector",
+  "measurement_status": "hold",
+  "reason": "Scale conflict above 1%",
+  "expected_hold": true,
+  "expected_ft2": 1067.5,
+  "observed_ft2": null,
+  "error_pct": null,
+  "rows": [
+    {
+      "room": "OFFICE",
+      "expected_ft2": 166.75,
+      "observed_ft2": null,
+      "iou": 0.9999998982964762,
+      "absolute_error_pct": null,
+      "passes": false
+    },
+    {
+      "room": "LOBBY",
+      "expected_ft2": 166.75,
+      "observed_ft2": null,
+      "iou": 0.9999998579657694,
+      "absolute_error_pct": null,
+      "passes": false
+    },
+    {
+      "room": "MEETING",
+      "expected_ft2": 126.5,
+      "observed_ft2": null,
+      "iou": 0.9999997388068849,
+      "absolute_error_pct": null,
+      "passes": false
+    },
+    {
+      "room": "STUDIO",
+      "expected_ft2": 360,
+      "observed_ft2": null,
+      "iou": 0.9999999756335297,
+      "absolute_error_pct": null,
+      "passes": false
+    },
+    {
+      "room": "TRAINING",
+      "expected_ft2": 247.5,
+      "observed_ft2": null,
+      "iou": 0.9999999291157236,
+      "absolute_error_pct": null,
+      "passes": false
+    }
+  ],
+  "extras": [],
+  "limit_pct": 1,
+  "minimum_iou": 0.95,
+  "browser_fault": "none",
+  "check_passed": true
+}

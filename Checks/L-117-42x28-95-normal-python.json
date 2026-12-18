@@ -1,0 +1,58 @@
+{
+  "file": "L-117-42x28-95-normal.pdf",
+  "sha256": "edb85e8ec0a5a163d1936e7571d16b3f826bb8070da17fc6fc022a7563d27e5d",
+  "route": "vector",
+  "measurement_status": "review",
+  "reason": "Check inferred door closures and room limits",
+  "expected_hold": false,
+  "expected_ft2": 1067.5,
+  "observed_ft2": 1067.50005166677,
+  "error_pct": 4.839978462456429e-06,
+  "rows": [
+    {
+      "room": "OFFICE",
+      "expected_ft2": 166.75,
+      "observed_ft2": 166.749979333292,
+      "iou": 0.9999998982964762,
+      "absolute_error_pct": 1.2393827886203468e-05,
+      "passes": true
+    },
+    {
+      "room": "LOBBY",
+      "expected_ft2": 166.75,
+      "observed_ft2": 166.749979333292,
+      "iou": 0.9999998579657694,
+      "absolute_error_pct": 1.2393827886203468e-05,
+      "passes": true
+    },
+    {
+      "room": "MEETING",
+      "expected_ft2": 126.5,
+      "observed_ft2": 126.50005855567267,
+      "iou": 0.9999997388068849,
+      "absolute_error_pct": 4.6289069310923026e-05,
+      "passes": true
+    },
+    {
+      "room": "STUDIO",
+      "expected_ft2": 360,
+      "observed_ft2": 360.0000602778983,
+      "iou": 0.9999999756335297,
+      "absolute_error_pct": 1.674386063132971e-05,
+      "passes": true
+    },
+    {
+      "room": "TRAINING",
+      "expected_ft2": 247.5,
+      "observed_ft2": 247.499974166615,
+      "iou": 0.9999999291157236,
+      "absolute_error_pct": 1.0437731312595844e-05,
+      "passes": true
+    }
+  ],
+  "extras": [],
+  "limit_pct": 1,
+  "minimum_iou": 0.95,
+  "browser_fault": "none",
+  "check_passed": true
+}
